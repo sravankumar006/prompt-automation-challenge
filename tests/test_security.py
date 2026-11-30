@@ -29,3 +29,12 @@ def test_unit_get_api_key_raises_when_missing(monkeypatch) -> None:
     monkeypatch.setenv("GEMINI_API_KEY", "")
     with pytest.raises(MissingAPIKeyError):
         get_api_key()
+
+
+def test_validation_rejects_short_numeric_or_gibberish_inputs() -> None:
+    with pytest.raises(InputValidationError):
+        sanitize_input("2222")
+    with pytest.raises(InputValidationError):
+        sanitize_input("hi")
+    with pytest.raises(InputValidationError):
+        sanitize_input("abcdefghijklmnopqrstuvwxyz234")
