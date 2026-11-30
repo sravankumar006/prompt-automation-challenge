@@ -1,24 +1,24 @@
 # Task 3: Quantum Computing Automation & AI Comparison
 
 ## Low Criticality Tasks
-Quantum computing is currently considered economically and practically over-engineered for low-criticality tasks, as classical computing and standard AI handle these routine workloads with vastly superior cost-efficiency and simplicity.
+Low-criticality tasks can be automated using quantum computing, but it is currently over-engineered and economically inefficient compared to classical systems.
 
 ## Medium Criticality Tasks
-For medium-criticality tasks such as complex logistics optimization and financial modeling, quantum computing is rapidly approaching feasibility through hybrid classical-quantum algorithms, though hardware error rates remain a bottleneck.
+Medium-criticality tasks show high potential for quantum automation particularly in logistics, financial modeling, and combinatorial optimization where classical algorithms struggle.
 
 ## High Criticality Tasks
-High-criticality tasks requiring fault-tolerant cryptographic security, national infrastructure management, or life-critical medical simulations are currently unfeasible for pure quantum automation due to the lack of error-corrected logical qubits, though NISQ-era algorithms offer limited decision-support.
+High-criticality tasks cannot yet be reliably automated by quantum computing alone due to high gate error rates, decoherence, and the lack of fault-tolerant large-scale architectures.
 
 ## AI Technology (5 Comparison Points)
-- AI operates primarily on probabilistic inferences and pattern recognition derived from massive classical datasets.
-- AI hardware relies on high-performance classical architectures like GPUs, TPUs, and specialized neuromorphic chips.
-- AI excels at natural language processing, computer vision, and unstructured data interpretation.
-- AI models are widely deployed in commercial production environments today for immediate automation tasks.
-- AI decision-making can sometimes suffer from opaque black-box phenomena, making verification difficult in high-stakes scenarios.
+- AI models rely on statistical probability and pattern recognition over classical binary bit architectures.
+- Artificial intelligence currently runs efficiently on readily available classical hardware such as GPUs and TPUs.
+- AI systems are widely deployed across industries for automated decision-making in low and medium criticality tasks.
+- Training and operating AI models consume substantial electrical power but are operationally mature compared to quantum systems.
+- AI is prone to hallucination and bias, requiring robust guardrails and human oversight for high-criticality applications.
 
 ## Quantum Computing (5 Comparison Points)
-- Quantum computing operates on exact or probabilistic quantum mechanical states using superposition and entanglement.
-- Quantum hardware requires extreme cryogenic environments and specialized superconducting or trapped-ion processors.
-- Quantum computing excels at complex combinatorial optimization, molecular simulation, and prime factorization.
-- Quantum computing is still in the Noisy Intermediate-Scale Quantum era, with widespread production automation largely in the future.
-- Quantum algorithms leverage native mathematical interference to evaluate multiple solution pathways simultaneously.
+- Quantum computing utilizes qubits that leverage superposition and entanglement to process complex multidimensional state spaces.
+- Quantum systems require extreme cryogenic environments and specialized isolation to maintain quantum coherence.
+- Quantum computing is still in the Noisy Intermediate-Scale Quantum era, limiting its readiness for robust operational automation.
+- Quantum algorithms excel exponentially at specific mathematical problems like integer factorization and complex optimization.
+- Quantum computing for high-criticality tasks is currently limited by error rates and requires advanced error correction not yet fully realized.

@@ -1,64 +1,62 @@
 {
   "task1_ecommerce": {
     "is_possible": true,
-    "feasibility_analysis": "AI can effectively automate medium-criticality e-commerce operations, such as dynamic pricing adjustments, inventory restocking predictions, automated customer dispute resolution, and personalized product recommendations. These tasks benefit from Large Language Models and machine learning pipelines that can process unstructured customer data and structured transactional logs at scale.",
+    "feasibility_analysis": "Medium-criticality e-commerce tasks such as dynamic pricing adjustments, inventory replenishment forecasting, automated customer dispute triage, and personalized marketing campaigns can be highly automated using modern AI models. These workflows benefit from combining structured database rules with LLM-driven unstructured text processing to execute business logic autonomously while referring edge cases to human operators.",
     "risks": [
-      "Hallucinations or unauthorized discounts in automated customer service interactions leading to financial loss.",
-      "Data drift and over-optimization in predictive inventory or dynamic pricing models causing sudden revenue dips or supply chain disruption.",
-      "Unintended exposure of sensitive customer personally identifiable information (PII) during model training or prompt injection attacks on conversational agents."
+      "Hallucinations or logic errors leading to incorrect automated customer refunds or unauthorized product discounting.",
+      "Data poisoning or prompt injection attacks via customer-facing support chat inputs manipulating automated inventory overrides.",
+      "Drift in predictive demand forecasting models causing severe stockouts or overstocking during unexpected market shifts."
     ],
     "mitigations": [
-      "Implement strict guardrails and deterministic validation layers that cap automated financial transactions or discount thresholds below a strict risk ceiling.",
-      "Establish robust human-in-the-loop (HITL) approval workflows for high-value actions and anomalous system recommendations.",
-      "Deploy comprehensive input sanitization, output filtering, and continuous monitoring pipelines to detect adversarial prompts and data drift in real time."
+      "Implement strict rule-based guardrails and financial transaction thresholds that require multi-factor human approval for actions exceeding defined risk limits.",
+      "Deploy robust input sanitization layers and adversarial prompt filtering to neutralize injection attacks before they reach backend e-commerce APIs.",
+      "Establish automated canary deployments, continuous data drift monitoring, and regular fallback to deterministic baseline logic for mission-critical operations."
     ]
   },
   "task2_medical": {
-    "is_possible_and_safe": "Automating high-criticality medical domain tasks is technically feasible through advanced AI and clinical decision support systems, but it is not inherently safe without rigorous human-in-the-loop oversight, strict validation, and continuous post-market surveillance due to the irreversible nature of medical errors.",
+    "is_possible_and_safe": "Automating high-criticality medical tasks is technically feasible and holds immense value, but it is not universally safe without rigorous human-in-the-loop oversight, strict regulatory compliance, and robust clinical validation.",
     "pros": [
-      "Significantly reduces cognitive overload and administrative burden for clinical staff, allowing more direct patient care.",
-      "Enables rapid, data-driven synthesis of vast patient datasets to assist in complex differential diagnoses.",
-      "Minimizes human fatigue-related errors in medication dosing calculations and routine treatment scheduling.",
-      "Standardizes adherence to evidence-based clinical guidelines across diverse healthcare delivery networks.",
-      "Improves scalability and access to specialized diagnostic insights in remote or under-resourced medical settings."
+      "Significantly reduces human error in repetitive calculation and diagnostic data entry tasks.",
+      "Accelerates the speed of clinical decision support and emergency triage in time-sensitive scenarios.",
+      "Provides consistent application of evidence-based clinical guidelines without fatigue.",
+      "Enhances operational efficiency and reduces administrative burden on overextended clinical staff.",
+      "Enables continuous remote patient monitoring and early detection of physiological deterioration."
     ],
     "cons": [
-      "High risk of catastrophic failure if algorithmic bias or data drift leads to misdiagnosis or incorrect treatment.",
-      "Complete lack of human empathy, clinical intuition, and contextual awareness when managing unpredictable emergencies.",
-      "Severe regulatory, legal, and ethical ambiguities regarding liability when autonomous clinical decisions fail.",
-      "Vulnerability to adversarial attacks, data corruption, and privacy breaches targeting sensitive health records.",
-      "Potential over-reliance or automation complacency among clinicians, leading to degraded critical thinking skills."
+      "Risk of catastrophic patient harm due to algorithmic bias, hallucinations, or technical failures.",
+      "Lack of contextual empathy and complex clinical intuition that human physicians inherently provide.",
+      "Complex regulatory approval pathways and liability ambiguities when automated errors occur.",
+      "High risk of workflow disruption and alert fatigue if integration with existing EHR systems is poor.",
+      "Vulnerability to adversarial attacks, data corruption, and severe privacy breaches involving PHI."
     ],
     "risks": [
-      "Algorithmic hallucinations resulting in incorrect prescription or surgical interventions directly harming patients.",
-      "Compromise of protected health information (PHI) via system breaches violating regulatory standards like HIPAA.",
-      "Unclear legal liability attribution among software developers, healthcare institutions, and attending physicians.",
-      "Systemic bias leading to disparities in diagnostic accuracy and care quality for minority patient populations."
+      "Misdiagnosis or improper dosage recommendations resulting in patient mortality or severe morbidity.",
+      "Unauthorized access or leakage of highly sensitive Protected Health Information (PHI).",
+      "Unclear liability attribution among software vendors, healthcare institutions, and attending physicians."
     ],
     "mitigations": [
-      "Enforce mandatory human-in-the-loop (HITL) validation for all critical diagnostic and therapeutic outputs.",
-      "Implement continuous real-time monitoring and anomaly detection to identify data drift and model degradation.",
-      "Establish clear regulatory frameworks defining strict liability boundaries and rigorous pre-market validation protocols.",
-      "Deploy advanced cryptographic controls and role-based access mechanisms to secure sensitive health data."
+      "Mandate rigorous human-in-the-loop validation for all high-criticality diagnostic and therapeutic outputs.",
+      "Implement comprehensive encryption, zero-trust architectures, and strict HIPAA-compliant access controls.",
+      "Establish clear regulatory frameworks, continuous post-market surveillance, and comprehensive medical malpractice coverage."
     ]
   },
   "task3_quantum": {
-    "low_criticality_feasibility": "Quantum computing is currently considered economically and practically over-engineered for low-criticality tasks, as classical computing and standard AI handle these routine workloads with vastly superior cost-efficiency and simplicity.",
-    "medium_criticality_feasibility": "For medium-criticality tasks such as complex logistics optimization and financial modeling, quantum computing is rapidly approaching feasibility through hybrid classical-quantum algorithms, though hardware error rates remain a bottleneck.",
-    "high_criticality_feasibility": "High-criticality tasks requiring fault-tolerant cryptographic security, national infrastructure management, or life-critical medical simulations are currently unfeasible for pure quantum automation due to the lack of error-corrected logical qubits, though NISQ-era algorithms offer limited decision-support.",
+    "low_criticality_feasibility": "Low-criticality tasks can be automated using quantum computing, but it is currently over-engineered and economically inefficient compared to classical systems.",
+    "medium_criticality_feasibility": "Medium-criticality tasks show high potential for quantum automation particularly in logistics, financial modeling, and combinatorial optimization where classical algorithms struggle.",
+    "high_criticality_feasibility": "High-criticality tasks cannot yet be reliably automated by quantum computing alone due to high gate error rates, decoherence, and the lack of fault-tolerant large-scale architectures.",
     "ai_comparison_points": [
-      "AI operates primarily on probabilistic inferences and pattern recognition derived from massive classical datasets.",
-      "AI hardware relies on high-performance classical architectures like GPUs, TPUs, and specialized neuromorphic chips.",
-      "AI excels at natural language processing, computer vision, and unstructured data interpretation.",
-      "AI models are widely deployed in commercial production environments today for immediate automation tasks.",
-      "AI decision-making can sometimes suffer from opaque black-box phenomena, making verification difficult in high-stakes scenarios."
+      "AI models rely on statistical probability and pattern recognition over classical binary bit architectures.",
+      "Artificial intelligence currently runs efficiently on readily available classical hardware such as GPUs and TPUs.",
+      "AI systems are widely deployed across industries for automated decision-making in low and medium criticality tasks.",
+      "Training and operating AI models consume substantial electrical power but are operationally mature compared to quantum systems.",
+      "AI is prone to hallucination and bias, requiring robust guardrails and human oversight for high-criticality applications."
     ],
     "quantum_comparison_points": [
-      "Quantum computing operates on exact or probabilistic quantum mechanical states using superposition and entanglement.",
-      "Quantum hardware requires extreme cryogenic environments and specialized superconducting or trapped-ion processors.",
-      "Quantum computing excels at complex combinatorial optimization, molecular simulation, and prime factorization.",
-      "Quantum computing is still in the Noisy Intermediate-Scale Quantum era, with widespread production automation largely in the future.",
-      "Quantum algorithms leverage native mathematical interference to evaluate multiple solution pathways simultaneously."
+      "Quantum computing utilizes qubits that leverage superposition and entanglement to process complex multidimensional state spaces.",
+      "Quantum systems require extreme cryogenic environments and specialized isolation to maintain quantum coherence.",
+      "Quantum computing is still in the Noisy Intermediate-Scale Quantum era, limiting its readiness for robust operational automation.",
+      "Quantum algorithms excel exponentially at specific mathematical problems like integer factorization and complex optimization.",
+      "Quantum computing for high-criticality tasks is currently limited by error rates and requires advanced error correction not yet fully realized."
     ]
   }
 }
