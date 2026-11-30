@@ -8,6 +8,7 @@ from src.utils.exporter import (
     format_task3_markdown,
     save_single_report,
 )
+from src.utils.txt_exporter import save_plain_text_output
 
 DEFAULT_QUESTIONS = {
     "1": "Can AI safely automate product recommendations, inventory management and order processing in e-commerce?",
@@ -46,6 +47,9 @@ def main() -> None:
             result3 = QuantumChain().run(user_question)
             markdown_out = format_task3_markdown(result3)
             save_single_report("task3_quantum.md", markdown_out, result3.model_dump())
+
+        txt_file = save_plain_text_output(choice, markdown_out)
+        print(f"Saved plain-text report to: {txt_file}\n")
 
         print("=== AI ANALYSIS ===\n")
         print(markdown_out)
